@@ -1,0 +1,16 @@
+1. Find the difference between List, Tuple, & Array. (usecase, when to use which with example.)
+2. What do you mean by Lambda function? Explain with an example.
+3. Explain list function append() & extend().
+4. How exception is handled in python (try, except, else, finally.).
+5. What do you mean by Decorator?
+    - How you can create Customized decorator?
+    - How you can create Parameterized decorator?
+    - How you will add 2 Numbers using decorator?
+    with examples.
+6. What do you mean by Abstraction. How do you define Abstract class or function by using Abstraction?
+7. What do you mean by MRO (Methor Resolution Order) ?
+8. What do you mean by GIL (Global Interpretor Lock)?
+9. What if we don't use "With" statement?
+10. What is the difference between static and a class method?
+
+Extra : What is design pattern.
